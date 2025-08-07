@@ -1,0 +1,8 @@
+{
+  "name": "Emoji Picker",
+  "author": "Phantom",
+  "icon": "emoji_emotions",
+  "description": "Insert emojis into your code with one tap!",
+  "main": "main.js",
+  "version": "1.0.0"
+}
